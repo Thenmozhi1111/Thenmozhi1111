@@ -7,10 +7,10 @@ applications for individuals, startups and businesses.
 
 ### 💻 My Tech Stack
 
-- Frontend: React, JavaScript, TypeScript, Tailwind CSS
+- Frontend: HTML, CSS, React, JavaScript, TypeScript, Tailwind CSS
 - Backend: Node.js, Express.js
-- Database: PostgreSQL, MySQL
-- Tools: Git, GitHub, Postman, Vercel
+- Database: PostgreSQL, MySQL, MongoDB
+- Tools: Git, GitHub, Postman, Vercel, Render
 
 ### 🚀 Featured Projects
 
